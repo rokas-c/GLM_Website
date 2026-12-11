@@ -1,0 +1,1 @@
+<?php get_header(); ?><?php while ( have_posts() ) : the_post(); ?><section class="page-hero"><div class="container"><p class="kicker">Gedimino lituanistinė mokykla</p><h1><?php the_title(); ?></h1></div></section><div class="container page-content"><article><?php the_content(); ?></article></div><?php endwhile; ?><?php get_footer(); ?>
