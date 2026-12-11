@@ -1,5 +1,15 @@
-# GLM Starter tema
+# Gedimino lituanistinė mokykla
 
-Šią aplanko struktūrą nukopijuokite į `wp-content/themes/glm-starter` vietiniame WordPress projekte. Tada WordPress administracijoje įjunkite **Išvaizda → Temos → GLM Starter**.
+WordPress svetainė Gedimino lituanistinei mokyklai Ilinojuje. Svetainėje pateikiama informacija apie mokyklą, jos programas, registraciją, naujienas ir bendruomenę.
 
-Tema sąmoningai paprasta: ji pateikia pradinį, mobiliesiems pritaikytą karkasą ir leidžia turinį redaguoti per WordPress puslapius. Į `assets/hero-placeholder.jpg` vėliau įkelkite pasirinktą pagrindinio puslapio nuotrauką arba pakeiskite ją per `style.css`.
+## Svetainės vaizdas
+
+![Gedimino lituanistinės mokyklos svetainės peržiūra](assets/github.png)
+
+## Apie projektą
+
+Tai individualiai sukurta WordPress tema, pritaikyta kompiuteriams ir mobiliesiems įrenginiams. Svetainė kuriama ir testuojama lokaliai naudojant XAMPP.
+
+Temą galima įdėti į WordPress aplanką `wp-content/themes/glm-starter` ir aktyvuoti per **Appearance → Themes**.
+
+Nuotraukos ir kitas svetainės turinys naudojami gavus leidimą. Šis leidimas nesuteikia kitiems teisės jų naudoti.
